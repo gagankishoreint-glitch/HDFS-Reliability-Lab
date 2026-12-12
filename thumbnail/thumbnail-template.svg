@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">HDFS Reliability Lab thumbnail</title><desc id="desc">A dark technical title card showing a sequence of log events feeding an anomaly probability estimate.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111719"/><stop offset="1" stop-color="#202f29"/></linearGradient><linearGradient id="bar"><stop stop-color="#88c45a"/><stop offset="1" stop-color="#d4fa7c"/></linearGradient></defs>
+<rect width="1280" height="720" fill="url(#bg)"/><path d="M0 570H1280M0 600H1280M0 630H1280" stroke="#293734"/><path d="M790 0V720M820 0V720M850 0V720" stroke="#293734"/>
+<rect x="65" y="65" width="1150" height="590" rx="18" fill="none" stroke="#c4fa53" stroke-opacity=".45" stroke-width="2"/>
+<text x="110" y="166" fill="#c4fa53" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="6">STANFORD · PROBABILITY FOR AI</text>
+<text x="105" y="315" fill="#f0f3ee" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-3">HDFS</text><text x="105" y="400" fill="#f0f3ee" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-3">RELIABILITY LAB</text>
+<text x="110" y="467" fill="#abb9b0" font-family="Arial,sans-serif" font-size="27">Can log patterns tell us when a block looks anomalous?</text>
+<rect x="110" y="532" width="470" height="6" rx="3" fill="#34443b"/><rect x="110" y="532" width="342" height="6" rx="3" fill="url(#bar)"/>
+<g transform="translate(730 205)"><rect width="405" height="320" rx="14" fill="#172120" stroke="#44534b"/><text x="30" y="44" fill="#82928a" font-family="monospace" font-size="15" letter-spacing="2">TRACE / BLOCK EVENTS</text>
+<g font-family="monospace" font-size="17"><text x="30" y="97" fill="#aab8b0">receiving_block</text><text x="337" y="97" fill="#c4fa53">× 3</text><text x="30" y="143" fill="#aab8b0">block_served</text><text x="337" y="143" fill="#c4fa53">× 1</text><text x="30" y="189" fill="#efaa86">serving_exception</text><text x="337" y="189" fill="#efaa86">× 2</text></g><path d="M30 220H375" stroke="#36443c"/><text x="30" y="260" fill="#83928a" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">MODEL ESTIMATE</text><text x="30" y="305" fill="#d5fb81" font-family="Arial,sans-serif" font-size="44" font-weight="700">P(ANOMALY | TRACE)</text></g>
+<text x="110" y="605" fill="#83928a" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">26 FEATURES · LOGISTIC REGRESSION · HELD-OUT EVALUATION</text>
+</svg>
