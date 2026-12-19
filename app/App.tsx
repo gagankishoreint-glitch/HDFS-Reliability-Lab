@@ -350,10 +350,10 @@ function App() {
                       angle={-35}
                       textAnchor="end"
                       height={88}
-                      tick={{ fontSize: 14 }}
+                      tick={{ fontSize: 16 }}
                       tickMargin={12}
                     />
-                    <YAxis width={76} tick={{ fontSize: 14 }} tickFormatter={(value: number) => value.toLocaleString()} />
+                    <YAxis width={76} tick={{ fontSize: 16 }} tickFormatter={(value: number) => value.toLocaleString()} />
                     <Tooltip
                       formatter={(value: unknown, name: unknown) => [Number(value).toLocaleString(), String(name)]}
                     />
@@ -385,12 +385,12 @@ function App() {
                       angle={-35}
                       textAnchor="end"
                       height={88}
-                      tick={{ fontSize: 14 }}
+                      tick={{ fontSize: 16 }}
                       tickMargin={12}
                     />
                     <YAxis
                       width={76}
-                      tick={{ fontSize: 14 }}
+                      tick={{ fontSize: 16 }}
                       domain={[0, 'auto']}
                       tickFormatter={(value: number) => `${value}%`}
                     />
