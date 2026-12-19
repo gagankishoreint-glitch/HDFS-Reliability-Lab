@@ -1,0 +1,67 @@
+{
+  "canonical_baseline_enforced": true,
+  "counts": {
+    "evaluation_prediction_rows": 86260,
+    "processed_dataset_rows": 575061,
+    "signatures_in_multiple_partitions": 65,
+    "unique_signatures": 92
+  },
+  "generated_at_utc": "2026-12-19T06:39:07.489972+00:00",
+  "inputs": {
+    "api_prediction_stream": {
+      "bytes": 103149293,
+      "sha256": "30425b8a111e9fd620d6adcdd93c1abdf8c28588c97dae3fbb87820332088765"
+    },
+    "evaluation_predictions": {
+      "bytes": 8230068,
+      "sha256": "6c5fbf9232ace6c02c0244d57b5f321e65a0313d0625496ad242bd7dbb1e96ff"
+    },
+    "model_artifact": {
+      "bytes": 4265,
+      "sha256": "60f4d1d769b493eca11c273ed4c06dd8aa359fec263c7f1fd2fefeaecaeb5a9c"
+    },
+    "processed_dataset": {
+      "bytes": 70498711,
+      "sha256": "9aeabb6860db9f11d33c1dd6263113607d3db66d9700c678b13d2aeb5242d5ab"
+    },
+    "split_manifest": {
+      "bytes": 42013820,
+      "sha256": "b2dee431243a895e972bd4c417e797048e5ad3c01df9cd0be64d00dc9c4c1765"
+    }
+  },
+  "outputs": {
+    "reliability.json": {
+      "bytes": 3873,
+      "sha256": "8a69194f74dc39e3b12c062f6738911afae5f8692d8f04351f42a88430f5653f"
+    },
+    "results.json": {
+      "bytes": 4770,
+      "sha256": "85ed53a4a065832235468ba0d54fedac74df041b7cb7ff6f5c833ca8f47db034"
+    },
+    "score_hist.json": {
+      "bytes": 6673,
+      "sha256": "e1a9d4cfe7c8aed1b335bf9eb738de661e856aad7e234ce99430e519f69c0c8e"
+    },
+    "signatures.json": {
+      "bytes": 60971,
+      "sha256": "82df59c588de56d52f73fc7e04ea6d019e5c1431fdbb370bc903d6ad573d7812"
+    },
+    "splits.json": {
+      "bytes": 747,
+      "sha256": "81a06e453a4362fdde86efa4e369e55a7b31e3047dd37e225f74d52b32b4760a"
+    },
+    "sweep.json": {
+      "bytes": 22055,
+      "sha256": "8b48747cf618b10b2a5770e3d6c6403f0b5857cbf7308bd2ed99fd24cfe3712a"
+    }
+  },
+  "privacy": {
+    "block_ids_exported": false,
+    "raw_log_text_exported": false,
+    "row_level_predictions_exported": false
+  },
+  "schema_version": "1.0",
+  "source_repository": "System-Reliability-and-Failure-Detection",
+  "source_revision": "0500781b308c38abfe28ef41083526c6fa5aa601",
+  "working_tree_dirty": true
+}

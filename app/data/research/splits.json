@@ -1,0 +1,36 @@
+{
+  "class_counts": {
+    "anomaly": 16838,
+    "normal": 558223
+  },
+  "partitioning": {
+    "method": "stable BLAKE2b block-ID hash, stratified by dataset label",
+    "ratios": {
+      "calibration": 0.15,
+      "evaluation": 0.15,
+      "train": 0.7
+    },
+    "seed": "hdfs-block-level-split-v1",
+    "signature_overlap_is_allowed": true
+  },
+  "partitions": {
+    "calibration": {
+      "anomaly": 2526,
+      "normal": 83733,
+      "total": 86259
+    },
+    "evaluation": {
+      "anomaly": 2526,
+      "normal": 83734,
+      "total": 86260
+    },
+    "train": {
+      "anomaly": 11786,
+      "normal": 390756,
+      "total": 402542
+    }
+  },
+  "signatures_in_multiple_partitions": 65,
+  "total_blocks": 575061,
+  "unique_signatures": 92
+}

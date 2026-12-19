@@ -1,0 +1,2693 @@
+{
+  "contains_block_ids": false,
+  "signature_definition": "26-bit event-presence vector; 1 means the corresponding event count is greater than zero",
+  "signatures": [
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11110010000110000000000000",
+      "signature_hash": "0335874578bc3ab676e1e723a64e803b",
+      "total": 3
+    },
+    {
+      "anomaly_count": 9,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 9,
+          "normal": 0,
+          "total": 9
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111101111000000001000",
+      "signature_hash": "041095c4b1c12fa42cd3ac9851161d91",
+      "total": 9
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110001111000000000001",
+      "signature_hash": "04800b1ec5802caa6bcdfe01eff6b6ab",
+      "total": 1
+    },
+    {
+      "anomaly_count": 6,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "train": {
+          "anomaly": 3,
+          "normal": 0,
+          "total": 3
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111000000000100000000",
+      "signature_hash": "06606cd317dee92c7a8150bdb8d409e0",
+      "total": 6
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111010110100000000010",
+      "signature_hash": "0c2815f9dd543067db667ac58758d90c",
+      "total": 1
+    },
+    {
+      "anomaly_count": 272,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 40,
+          "normal": 0,
+          "total": 40
+        },
+        "evaluation": {
+          "anomaly": 29,
+          "normal": 0,
+          "total": 29
+        },
+        "train": {
+          "anomaly": 203,
+          "normal": 0,
+          "total": 203
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110000000001000000000",
+      "signature_hash": "106ab63575689e8cc863d8a31f64d8ce",
+      "total": 272
+    },
+    {
+      "anomaly_count": 13,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 12,
+          "normal": 0,
+          "total": 12
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11111010000000001000000000",
+      "signature_hash": "11e218b91a587a1335ef940a1f27e7dd",
+      "total": 13
+    },
+    {
+      "anomaly_count": 83,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 10,
+          "normal": 0,
+          "total": 10
+        },
+        "evaluation": {
+          "anomaly": 16,
+          "normal": 0,
+          "total": 16
+        },
+        "train": {
+          "anomaly": 57,
+          "normal": 0,
+          "total": 57
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11110010000000010000000000",
+      "signature_hash": "133597be0b88de2ac255c5be5bef1b21",
+      "total": 83
+    },
+    {
+      "anomaly_count": 3231,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 504,
+          "normal": 0,
+          "total": 504
+        },
+        "evaluation": {
+          "anomaly": 459,
+          "normal": 0,
+          "total": 459
+        },
+        "train": {
+          "anomaly": 2268,
+          "normal": 0,
+          "total": 2268
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "10000010000000100000000000",
+      "signature_hash": "1391f3bd94f8cc91e4c9cc86b59555e3",
+      "total": 3231
+    },
+    {
+      "anomaly_count": 47,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 4,
+          "normal": 795,
+          "total": 799
+        },
+        "evaluation": {
+          "anomaly": 11,
+          "normal": 736,
+          "total": 747
+        },
+        "train": {
+          "anomaly": 32,
+          "normal": 3569,
+          "total": 3601
+        }
+      },
+      "normal_count": 5100,
+      "observed_anomaly_share": 0.009131532931804935,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111000000000000000000",
+      "signature_hash": "174d6cff62ceb88af95494db2a5467c2",
+      "total": 5147
+    },
+    {
+      "anomaly_count": 58,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 5,
+          "normal": 0,
+          "total": 5
+        },
+        "evaluation": {
+          "anomaly": 11,
+          "normal": 0,
+          "total": 11
+        },
+        "train": {
+          "anomaly": 42,
+          "normal": 1,
+          "total": 43
+        }
+      },
+      "normal_count": 1,
+      "observed_anomaly_share": 0.9830508474576272,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111110000000100000000",
+      "signature_hash": "1d84b2a82adba79f6256098c95c1e14f",
+      "total": 59
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111101111100011110000",
+      "signature_hash": "20d009a708b150e8af3712b1f5c6e8ae",
+      "total": 2
+    },
+    {
+      "anomaly_count": 0,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 1,
+          "total": 1
+        }
+      },
+      "normal_count": 1,
+      "observed_anomaly_share": 0.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11110010011111000000000000",
+      "signature_hash": "2271e2733ed938ca7f1bb68a3d087f3f",
+      "total": 1
+    },
+    {
+      "anomaly_count": 599,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 79,
+          "normal": 14,
+          "total": 93
+        },
+        "evaluation": {
+          "anomaly": 106,
+          "normal": 12,
+          "total": 118
+        },
+        "train": {
+          "anomaly": 414,
+          "normal": 52,
+          "total": 466
+        }
+      },
+      "normal_count": 78,
+      "observed_anomaly_share": 0.8847858197932054,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111111111000000000000",
+      "signature_hash": "22e1d366be5e4ff30f98bb36b4cab737",
+      "total": 677
+    },
+    {
+      "anomaly_count": 48,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 6,
+          "normal": 0,
+          "total": 6
+        },
+        "evaluation": {
+          "anomaly": 4,
+          "normal": 0,
+          "total": 4
+        },
+        "train": {
+          "anomaly": 38,
+          "normal": 0,
+          "total": 38
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111000000010000000000",
+      "signature_hash": "265f996f2d4d38e54459e9807a0dad2c",
+      "total": 48
+    },
+    {
+      "anomaly_count": 0,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 13,
+          "total": 13
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 10,
+          "total": 10
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 53,
+          "total": 53
+        }
+      },
+      "normal_count": 76,
+      "observed_anomaly_share": 0.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11110010001111000000000000",
+      "signature_hash": "275b2d6772b069025459cc918739f25a",
+      "total": 76
+    },
+    {
+      "anomaly_count": 538,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 81,
+          "normal": 11001,
+          "total": 11082
+        },
+        "evaluation": {
+          "anomaly": 86,
+          "normal": 11149,
+          "total": 11235
+        },
+        "train": {
+          "anomaly": 371,
+          "normal": 52059,
+          "total": 52430
+        }
+      },
+      "normal_count": 74209,
+      "observed_anomaly_share": 0.007197613282138414,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111100000000000000000",
+      "signature_hash": "287b8043ea6dbf9697b0e549464ea2e9",
+      "total": 74747
+    },
+    {
+      "anomaly_count": 102,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 22,
+          "normal": 0,
+          "total": 22
+        },
+        "evaluation": {
+          "anomaly": 15,
+          "normal": 0,
+          "total": 15
+        },
+        "train": {
+          "anomaly": 65,
+          "normal": 0,
+          "total": 65
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110010000001000000000",
+      "signature_hash": "2ae24d1ea70fde910a7cb900b7aec94c",
+      "total": 102
+    },
+    {
+      "anomaly_count": 36,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 4,
+          "normal": 0,
+          "total": 4
+        },
+        "evaluation": {
+          "anomaly": 9,
+          "normal": 0,
+          "total": 9
+        },
+        "train": {
+          "anomaly": 23,
+          "normal": 0,
+          "total": 23
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111000000001000000000",
+      "signature_hash": "2dfbd21aa010b063449de0777aee1c8b",
+      "total": 36
+    },
+    {
+      "anomaly_count": 16,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 4,
+          "normal": 373,
+          "total": 377
+        },
+        "evaluation": {
+          "anomaly": 3,
+          "normal": 379,
+          "total": 382
+        },
+        "train": {
+          "anomaly": 9,
+          "normal": 1814,
+          "total": 1823
+        }
+      },
+      "normal_count": 2566,
+      "observed_anomaly_share": 0.006196746707978312,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111010000000000000000",
+      "signature_hash": "2f97a04fc7a142795211d90a5e431536",
+      "total": 2582
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110001111100010110000",
+      "signature_hash": "32636a1c3cad09135391355cfe26e15e",
+      "total": 2
+    },
+    {
+      "anomaly_count": 433,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 61,
+          "normal": 7797,
+          "total": 7858
+        },
+        "evaluation": {
+          "anomaly": 65,
+          "normal": 7737,
+          "total": 7802
+        },
+        "train": {
+          "anomaly": 307,
+          "normal": 36265,
+          "total": 36572
+        }
+      },
+      "normal_count": 51799,
+      "observed_anomaly_share": 0.008289937203247052,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111110000000000000000",
+      "signature_hash": "32ff1f6dacbbb2cf5ff8ef5c40aa151c",
+      "total": 52232
+    },
+    {
+      "anomaly_count": 5,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 4,
+          "normal": 0,
+          "total": 4
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11111111111111000000001000",
+      "signature_hash": "37fdb565c8d0f347cf289f3c3b0fd612",
+      "total": 5
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110000110000000000000",
+      "signature_hash": "4109016ac2a66ef8221d472e76706ec8",
+      "total": 3
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111110000010000000000",
+      "signature_hash": "41c688e46af3d896a7bd99ce00d051c5",
+      "total": 1
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110001111010100000000",
+      "signature_hash": "46d0130f022f66febac5acf5e5a98670",
+      "total": 1
+    },
+    {
+      "anomaly_count": 280,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 51,
+          "normal": 3,
+          "total": 54
+        },
+        "evaluation": {
+          "anomaly": 31,
+          "normal": 1,
+          "total": 32
+        },
+        "train": {
+          "anomaly": 198,
+          "normal": 4,
+          "total": 202
+        }
+      },
+      "normal_count": 8,
+      "observed_anomaly_share": 0.9722222222222222,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111110000001000000000",
+      "signature_hash": "4c06bd98dd24f7e5cf4f0bd978e9f699",
+      "total": 288
+    },
+    {
+      "anomaly_count": 113,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 14,
+          "normal": 0,
+          "total": 14
+        },
+        "evaluation": {
+          "anomaly": 19,
+          "normal": 0,
+          "total": 19
+        },
+        "train": {
+          "anomaly": 80,
+          "normal": 1,
+          "total": 81
+        }
+      },
+      "normal_count": 1,
+      "observed_anomaly_share": 0.9912280701754386,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110011111000000000000",
+      "signature_hash": "5229754e8cd3da465b2e59c882ad4210",
+      "total": 114
+    },
+    {
+      "anomaly_count": 522,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 62,
+          "normal": 1,
+          "total": 63
+        },
+        "evaluation": {
+          "anomaly": 87,
+          "normal": 0,
+          "total": 87
+        },
+        "train": {
+          "anomaly": 373,
+          "normal": 3,
+          "total": 376
+        }
+      },
+      "normal_count": 4,
+      "observed_anomaly_share": 0.9923954372623575,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111100000001000000000",
+      "signature_hash": "5374deff96078ff3ed6346c5e68c7d4b",
+      "total": 526
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111111111000000000001",
+      "signature_hash": "53b5f0b5af0cf145db702c9838cc5c91",
+      "total": 3
+    },
+    {
+      "anomaly_count": 4,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 3,
+          "normal": 0,
+          "total": 3
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111011111010000000000",
+      "signature_hash": "55736e147ab6db3cd73d7673c12f9a45",
+      "total": 4
+    },
+    {
+      "anomaly_count": 8,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 6,
+          "normal": 0,
+          "total": 6
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11111010001111000100000000",
+      "signature_hash": "57c9fb8f23cc3ccafaca2c1df5ab94a0",
+      "total": 8
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110011111101010110000",
+      "signature_hash": "65f05c65215b5afe5ecb77df7a61bd8d",
+      "total": 1
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11111111110110100000000010",
+      "signature_hash": "677870355678eb5a762024ea78ced849",
+      "total": 3
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111110110000000000000",
+      "signature_hash": "679cfd934c2493ce3fdbf43305772fbd",
+      "total": 3
+    },
+    {
+      "anomaly_count": 10,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "train": {
+          "anomaly": 7,
+          "normal": 0,
+          "total": 7
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "10100010000000100010100000",
+      "signature_hash": "6e8beddd03f929081a3f6f43fe81accb",
+      "total": 10
+    },
+    {
+      "anomaly_count": 273,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 38,
+          "normal": 0,
+          "total": 38
+        },
+        "evaluation": {
+          "anomaly": 45,
+          "normal": 0,
+          "total": 45
+        },
+        "train": {
+          "anomaly": 190,
+          "normal": 0,
+          "total": 190
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110000000010000000000",
+      "signature_hash": "6eeb5218e35c828d1d6740ea094e4e64",
+      "total": 273
+    },
+    {
+      "anomaly_count": 0,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 844,
+          "total": 844
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 826,
+          "total": 826
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 3905,
+          "total": 3905
+        }
+      },
+      "normal_count": 5575,
+      "observed_anomaly_share": 0.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11110010010000000000000000",
+      "signature_hash": "6fef357c2094e8b2dbacaa6992812ce3",
+      "total": 5575
+    },
+    {
+      "anomaly_count": 0,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 1,
+          "total": 1
+        }
+      },
+      "normal_count": 1,
+      "observed_anomaly_share": 0.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111100110000000000000",
+      "signature_hash": "709a7a41ace708f4ab9bd0f04f43d81f",
+      "total": 1
+    },
+    {
+      "anomaly_count": 185,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 28,
+          "normal": 3080,
+          "total": 3108
+        },
+        "evaluation": {
+          "anomaly": 29,
+          "normal": 2983,
+          "total": 3012
+        },
+        "train": {
+          "anomaly": 128,
+          "normal": 14405,
+          "total": 14533
+        }
+      },
+      "normal_count": 20468,
+      "observed_anomaly_share": 0.00895753643538469,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110010000000000000000",
+      "signature_hash": "724ba3c3033cf98402504ea454ee1aa6",
+      "total": 20653
+    },
+    {
+      "anomaly_count": 8,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "train": {
+          "anomaly": 5,
+          "normal": 0,
+          "total": 5
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11110010010000000100000000",
+      "signature_hash": "7d3496414827ff60613543ebd13c5c24",
+      "total": 8
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110001111000000110100",
+      "signature_hash": "7f57fce21bf7ffbee096f9b0f4dd0b86",
+      "total": 1
+    },
+    {
+      "anomaly_count": 104,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 16,
+          "normal": 0,
+          "total": 16
+        },
+        "evaluation": {
+          "anomaly": 15,
+          "normal": 0,
+          "total": 15
+        },
+        "train": {
+          "anomaly": 73,
+          "normal": 1,
+          "total": 74
+        }
+      },
+      "normal_count": 1,
+      "observed_anomaly_share": 0.9904761904761905,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111011111000000000000",
+      "signature_hash": "8049d250639cfffcb6a1f12763235d65",
+      "total": 105
+    },
+    {
+      "anomaly_count": 113,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 19,
+          "normal": 4,
+          "total": 23
+        },
+        "evaluation": {
+          "anomaly": 20,
+          "normal": 4,
+          "total": 24
+        },
+        "train": {
+          "anomaly": 74,
+          "normal": 15,
+          "total": 89
+        }
+      },
+      "normal_count": 23,
+      "observed_anomaly_share": 0.8308823529411765,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111001111000000000000",
+      "signature_hash": "80c8e5742cbacf1eef512ecf0eb5c51d",
+      "total": 136
+    },
+    {
+      "anomaly_count": 7,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 6,
+          "normal": 0,
+          "total": 6
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11110010000110000000001000",
+      "signature_hash": "835804f4a762a500244cbcf076d077d7",
+      "total": 7
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111101111100010110000",
+      "signature_hash": "84a8c3be5a6301bc8a7b04040793c6bd",
+      "total": 1
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111111111100011110000",
+      "signature_hash": "859f1587f73a4d1b9a098ffb26c746f8",
+      "total": 2
+    },
+    {
+      "anomaly_count": 49,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 9,
+          "normal": 0,
+          "total": 9
+        },
+        "evaluation": {
+          "anomaly": 6,
+          "normal": 0,
+          "total": 6
+        },
+        "train": {
+          "anomaly": 34,
+          "normal": 0,
+          "total": 34
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111010000010000000000",
+      "signature_hash": "87e4d43153db69954e348bc4f761a736",
+      "total": 49
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110000110000000001000",
+      "signature_hash": "8d58558b38d5f448e2f37c28a01954f5",
+      "total": 2
+    },
+    {
+      "anomaly_count": 1791,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 277,
+          "normal": 1,
+          "total": 278
+        },
+        "evaluation": {
+          "anomaly": 238,
+          "normal": 0,
+          "total": 238
+        },
+        "train": {
+          "anomaly": 1276,
+          "normal": 6,
+          "total": 1282
+        }
+      },
+      "normal_count": 7,
+      "observed_anomaly_share": 0.9961067853170189,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110001111000000000000",
+      "signature_hash": "8ec5caaf5ab7384de867c0912410e84d",
+      "total": 1798
+    },
+    {
+      "anomaly_count": 11,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 3,
+          "normal": 0,
+          "total": 3
+        },
+        "train": {
+          "anomaly": 8,
+          "normal": 0,
+          "total": 8
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110001111000000001000",
+      "signature_hash": "97773dc5dc666a49e379d86894c7700c",
+      "total": 11
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111001111100000000000",
+      "signature_hash": "9aeb4454f0f2aab7d5f5835e0c3d6393",
+      "total": 1
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111101111010000000000",
+      "signature_hash": "9c368eb102a41d744decc98c293b3716",
+      "total": 1
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110000000000000110100",
+      "signature_hash": "a200b0d6ff018e825c95c9647f23c492",
+      "total": 2
+    },
+    {
+      "anomaly_count": 133,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 20,
+          "normal": 0,
+          "total": 20
+        },
+        "evaluation": {
+          "anomaly": 17,
+          "normal": 0,
+          "total": 17
+        },
+        "train": {
+          "anomaly": 96,
+          "normal": 0,
+          "total": 96
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11110010000000000100000000",
+      "signature_hash": "a209112f377c64d7140ae535dfea02ae",
+      "total": 133
+    },
+    {
+      "anomaly_count": 53,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 5,
+          "normal": 0,
+          "total": 5
+        },
+        "evaluation": {
+          "anomaly": 6,
+          "normal": 0,
+          "total": 6
+        },
+        "train": {
+          "anomaly": 42,
+          "normal": 0,
+          "total": 42
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110010000000100000000",
+      "signature_hash": "a22d807925345b90b5a9b87782f12b72",
+      "total": 53
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111000110100000000010",
+      "signature_hash": "a2cf0955827e509358a2f9df1cf91dc3",
+      "total": 2
+    },
+    {
+      "anomaly_count": 540,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 91,
+          "normal": 0,
+          "total": 91
+        },
+        "evaluation": {
+          "anomaly": 87,
+          "normal": 0,
+          "total": 87
+        },
+        "train": {
+          "anomaly": 362,
+          "normal": 0,
+          "total": 362
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110000000000100000000",
+      "signature_hash": "a4c132483feae913bac8b4ea1df4f138",
+      "total": 540
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111101111001100000000",
+      "signature_hash": "a53d4127758f32ec1a91e1943770902b",
+      "total": 1
+    },
+    {
+      "anomaly_count": 577,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 88,
+          "normal": 1,
+          "total": 89
+        },
+        "evaluation": {
+          "anomaly": 77,
+          "normal": 2,
+          "total": 79
+        },
+        "train": {
+          "anomaly": 412,
+          "normal": 12,
+          "total": 424
+        }
+      },
+      "normal_count": 15,
+      "observed_anomaly_share": 0.9746621621621622,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111101111000000000000",
+      "signature_hash": "a723565d82ab272c6f044a081e1f027b",
+      "total": 592
+    },
+    {
+      "anomaly_count": 10,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 3,
+          "normal": 0,
+          "total": 3
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 6,
+          "normal": 0,
+          "total": 6
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "10100010000000100011100000",
+      "signature_hash": "abdbdf610122ea4d25b00209c6e058af",
+      "total": 10
+    },
+    {
+      "anomaly_count": 6,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "train": {
+          "anomaly": 4,
+          "normal": 0,
+          "total": 4
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110010000010000000000",
+      "signature_hash": "ac45b852beb72039d4c717e3609f7bc3",
+      "total": 6
+    },
+    {
+      "anomaly_count": 18,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 197,
+          "total": 197
+        },
+        "evaluation": {
+          "anomaly": 4,
+          "normal": 239,
+          "total": 243
+        },
+        "train": {
+          "anomaly": 14,
+          "normal": 989,
+          "total": 1003
+        }
+      },
+      "normal_count": 1425,
+      "observed_anomaly_share": 0.012474012474012475,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111010001111000000000000",
+      "signature_hash": "ae6140c0127064535a22b6402f0ca199",
+      "total": 1443
+    },
+    {
+      "anomaly_count": 21,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 3,
+          "normal": 0,
+          "total": 3
+        },
+        "evaluation": {
+          "anomaly": 5,
+          "normal": 0,
+          "total": 5
+        },
+        "train": {
+          "anomaly": 13,
+          "normal": 0,
+          "total": 13
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110001111100011110000",
+      "signature_hash": "ae8bf0a543e060d4a27c29dbe3ba3709",
+      "total": 21
+    },
+    {
+      "anomaly_count": 16,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 13,
+          "normal": 0,
+          "total": 13
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111010000001000000000",
+      "signature_hash": "b4b5d99d60a22b6974228d4cfb37ec5d",
+      "total": 16
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation"
+      ],
+      "signature_bits": "11111110001111100011100000",
+      "signature_hash": "b673f9e6ef852f4acadad8be9825c855",
+      "total": 1
+    },
+    {
+      "anomaly_count": 6,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 5,
+          "normal": 0,
+          "total": 5
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "10100010000000100011000000",
+      "signature_hash": "b6b2f27e1246c75e23470676549f64a4",
+      "total": 6
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111100110100000000010",
+      "signature_hash": "c20e85cd42e9e764e29ed0c3293bb233",
+      "total": 2
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation"
+      ],
+      "signature_bits": "11111111111111000100000000",
+      "signature_hash": "c3b978a7d27ff1504e25604a92aa63de",
+      "total": 1
+    },
+    {
+      "anomaly_count": 4,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11110010010000010000000000",
+      "signature_hash": "c9fc7383f779c967cd850b75a8e3aa50",
+      "total": 4
+    },
+    {
+      "anomaly_count": 3283,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 509,
+          "normal": 45193,
+          "total": 45702
+        },
+        "evaluation": {
+          "anomaly": 519,
+          "normal": 45045,
+          "total": 45564
+        },
+        "train": {
+          "anomaly": 2255,
+          "normal": 210157,
+          "total": 212412
+        }
+      },
+      "normal_count": 300395,
+      "observed_anomaly_share": 0.01081079301101825,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110000000000000000000",
+      "signature_hash": "ca88e7f4d5cb120b64a06e871449ba7e",
+      "total": 303678
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11111111001111010000000000",
+      "signature_hash": "caa1b715579a7a9eeeee47ec4d4f32bf",
+      "total": 3
+    },
+    {
+      "anomaly_count": 32,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 8,
+          "normal": 0,
+          "total": 8
+        },
+        "evaluation": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "train": {
+          "anomaly": 22,
+          "normal": 0,
+          "total": 22
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110001111000100000000",
+      "signature_hash": "ccbe53135f5eaa4a6586ae39e9191fe5",
+      "total": 32
+    },
+    {
+      "anomaly_count": 0,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 14400,
+          "total": 14400
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 14584,
+          "total": 14584
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 67333,
+          "total": 67333
+        }
+      },
+      "normal_count": 96317,
+      "observed_anomaly_share": 0.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11110010000000000000000000",
+      "signature_hash": "d062ecdab13ada82724e8bf7a1e30d86",
+      "total": 96317
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 16,
+          "total": 17
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 27,
+          "total": 27
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 108,
+          "total": 110
+        }
+      },
+      "normal_count": 151,
+      "observed_anomaly_share": 0.01948051948051948,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111010011111000000000000",
+      "signature_hash": "d49dd202b421aaaab9ea617585e4f7d5",
+      "total": 154
+    },
+    {
+      "anomaly_count": 124,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 24,
+          "normal": 0,
+          "total": 24
+        },
+        "evaluation": {
+          "anomaly": 20,
+          "normal": 0,
+          "total": 20
+        },
+        "train": {
+          "anomaly": 80,
+          "normal": 2,
+          "total": 82
+        }
+      },
+      "normal_count": 2,
+      "observed_anomaly_share": 0.9841269841269841,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111100000000100000000",
+      "signature_hash": "d5f5c2f97472643aa51fe1d4c56048ca",
+      "total": 126
+    },
+    {
+      "anomaly_count": 7,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 5,
+          "normal": 0,
+          "total": 5
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111100000010000000000",
+      "signature_hash": "d8351dce8d2752e84e93bf1244617616",
+      "total": 7
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111101111001000000000",
+      "signature_hash": "d9c634cd31543ddb9ffcb4fd7cbd953e",
+      "total": 2
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111111011111000100000000",
+      "signature_hash": "d9ef69f6386283bc9239b186ad19358c",
+      "total": 2
+    },
+    {
+      "anomaly_count": 10,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 3,
+          "normal": 0,
+          "total": 3
+        },
+        "train": {
+          "anomaly": 6,
+          "normal": 0,
+          "total": 6
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111010001111000000001000",
+      "signature_hash": "db976b1a0625f7df3a55e9d403749b4d",
+      "total": 10
+    },
+    {
+      "anomaly_count": 5,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 3,
+          "normal": 0,
+          "total": 3
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110001111010000000000",
+      "signature_hash": "de3b9eecaf8b73eabb46c18168386398",
+      "total": 5
+    },
+    {
+      "anomaly_count": 2950,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 420,
+          "normal": 0,
+          "total": 420
+        },
+        "evaluation": {
+          "anomaly": 452,
+          "normal": 0,
+          "total": 452
+        },
+        "train": {
+          "anomaly": 2078,
+          "normal": 0,
+          "total": 2078
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "10000010000000000000000000",
+      "signature_hash": "df2828c747f160cb6dd8436209faf54b",
+      "total": 2950
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110010110000000001000",
+      "signature_hash": "e9fb2cfdc5e65af66483549bbe847aa9",
+      "total": 1
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110000000000000100100",
+      "signature_hash": "ed73bb1db07fec941363a6115f0501ae",
+      "total": 1
+    },
+    {
+      "anomaly_count": 4,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration",
+        "train"
+      ],
+      "signature_bits": "11111111101111000100000000",
+      "signature_hash": "f0b58e6d8f73a066c7a43168a7889f64",
+      "total": 4
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110001111101011110000",
+      "signature_hash": "f0f79e233fb71cb063de6ab41958b16b",
+      "total": 1
+    },
+    {
+      "anomaly_count": 2,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111110001111100011000000",
+      "signature_hash": "f6cb9231c1f527eab52ded8a4fc06753",
+      "total": 2
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111111001111001000000000",
+      "signature_hash": "f77efabec7b6fa6427fb525c12dc789f",
+      "total": 1
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111110001111100011010000",
+      "signature_hash": "fa86cd04ba812a8da5da19937ffb8364",
+      "total": 3
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "calibration"
+      ],
+      "signature_bits": "11111110001111100011111010",
+      "signature_hash": "fcdf21cee170aa9641ef9d8bd90db7f8",
+      "total": 1
+    },
+    {
+      "anomaly_count": 3,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        },
+        "train": {
+          "anomaly": 2,
+          "normal": 0,
+          "total": 2
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "evaluation",
+        "train"
+      ],
+      "signature_bits": "11111010001111010000000000",
+      "signature_hash": "fdd8d6ad1b940516aebe1fa01dee7c7c",
+      "total": 3
+    },
+    {
+      "anomaly_count": 1,
+      "by_partition": {
+        "calibration": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "evaluation": {
+          "anomaly": 0,
+          "normal": 0,
+          "total": 0
+        },
+        "train": {
+          "anomaly": 1,
+          "normal": 0,
+          "total": 1
+        }
+      },
+      "normal_count": 0,
+      "observed_anomaly_share": 1.0,
+      "partitions_present": [
+        "train"
+      ],
+      "signature_bits": "11111010001111000000110100",
+      "signature_hash": "fed585d195144b2349db44e56ec1580a",
+      "total": 1
+    }
+  ],
+  "signatures_present_in_multiple_partitions": 65,
+  "unique_signature_count": 92
+}

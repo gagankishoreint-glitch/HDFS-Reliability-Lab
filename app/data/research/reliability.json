@@ -1,0 +1,130 @@
+{
+  "bin_count": 10,
+  "bins": [
+    {
+      "absolute_gap": 3.86610036976274e-06,
+      "anomalies": 1,
+      "bin": 1,
+      "count": 15413,
+      "mean_predicted_probability": 6.101419548438636e-05,
+      "observed_anomaly_rate": 6.48802958541491e-05,
+      "wilson_95_percent": {
+        "lower": 1.1453057160272555e-05,
+        "upper": 0.00036744808392605245
+      }
+    },
+    {
+      "absolute_gap": 0.0008898771813859382,
+      "anomalies": 56,
+      "bin": 2,
+      "count": 8483,
+      "mean_predicted_probability": 0.005711560989072626,
+      "observed_anomaly_rate": 0.006601438170458564,
+      "wilson_95_percent": {
+        "lower": 0.005087470019171984,
+        "upper": 0.008562067253648841
+      }
+    },
+    {
+      "absolute_gap": 0.0008470606764863168,
+      "anomalies": 70,
+      "bin": 3,
+      "count": 8188,
+      "mean_predicted_probability": 0.009396156914883972,
+      "observed_anomaly_rate": 0.008549096238397655,
+      "wilson_95_percent": {
+        "lower": 0.006772611071370222,
+        "upper": 0.010786500581823526
+      }
+    },
+    {
+      "absolute_gap": 0.000699581540787227,
+      "anomalies": 68,
+      "bin": 4,
+      "count": 6704,
+      "mean_predicted_probability": 0.010842779631479352,
+      "observed_anomaly_rate": 0.010143198090692125,
+      "wilson_95_percent": {
+        "lower": 0.008009480128602569,
+        "upper": 0.012837980217498046
+      }
+    },
+    {
+      "absolute_gap": 0.0005149673855622504,
+      "anomalies": 519,
+      "bin": 5,
+      "count": 45564,
+      "mean_predicted_probability": 0.011905538889381055,
+      "observed_anomaly_rate": 0.011390571503818805,
+      "wilson_95_percent": {
+        "lower": 0.010456566605047074,
+        "upper": 0.012406957877722164
+      }
+    },
+    {
+      "absolute_gap": 0.11412788389361861,
+      "anomalies": 286,
+      "bin": 6,
+      "count": 379,
+      "mean_predicted_probability": 0.6404895303544025,
+      "observed_anomaly_rate": 0.7546174142480211,
+      "wilson_95_percent": {
+        "lower": 0.7088822900891953,
+        "upper": 0.7952428393952595
+      }
+    },
+    {
+      "absolute_gap": 0.04879203349960215,
+      "anomalies": 394,
+      "bin": 7,
+      "count": 395,
+      "mean_predicted_probability": 0.9486763209307776,
+      "observed_anomaly_rate": 0.9974683544303797,
+      "wilson_95_percent": {
+        "lower": 0.9858009702512707,
+        "upper": 0.9995529625169866
+      }
+    },
+    {
+      "absolute_gap": 0.004981201177522987,
+      "anomalies": 457,
+      "bin": 8,
+      "count": 457,
+      "mean_predicted_probability": 0.995018798822477,
+      "observed_anomaly_rate": 1.0,
+      "wilson_95_percent": {
+        "lower": 0.9916642508021641,
+        "upper": 1.0
+      }
+    },
+    {
+      "absolute_gap": 0.00023169043884685436,
+      "anomalies": 464,
+      "bin": 9,
+      "count": 465,
+      "mean_predicted_probability": 0.9980811528044382,
+      "observed_anomaly_rate": 0.9978494623655914,
+      "wilson_95_percent": {
+        "lower": 0.9879203757741002,
+        "upper": 0.9996202763785755
+      }
+    },
+    {
+      "absolute_gap": 0.004194223291956178,
+      "anomalies": 211,
+      "bin": 10,
+      "count": 212,
+      "mean_predicted_probability": 0.9994772421598807,
+      "observed_anomaly_rate": 0.9952830188679245,
+      "wilson_95_percent": {
+        "lower": 0.9737694936398167,
+        "upper": 0.999166851154133
+      }
+    }
+  ],
+  "confidence_interval": "95% Wilson score interval for observed anomaly rate",
+  "expected_calibration_error": 0.0012578107966273217,
+  "interpretation": "Exact equal prediction scores are kept together. Bins are approximately equal-frequency and may vary in size. Reliability is assessed on this held-out HDFS block partition only. The raw logistic probabilities are not claimed to be calibrated.",
+  "method": "tie_preserving_equal_frequency",
+  "requested_bin_count": 10
+}
