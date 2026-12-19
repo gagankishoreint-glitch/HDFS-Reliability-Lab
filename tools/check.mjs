@@ -50,6 +50,15 @@ const BANNED = [
 const STYLE_BANNED = [
   [/@import\b/i, '@import can\'t be used here. Import each .css file from your code instead, like import \'./more.css\''],
 ];
+const MIN_FONT_PX = 16;
+function fontSizeBelowMinimum(value) {
+  const match = String(value).trim().match(/^([0-9]*\.?[0-9]+)(px|rem|em|pt)?$/i);
+  if (!match) return false;
+  const amount = Number(match[1]);
+  const unit = (match[2] || 'px').toLowerCase();
+  const px = unit === 'rem' || unit === 'em' ? amount * 16 : unit === 'pt' ? amount * 96 / 72 : amount;
+  return px < MIN_FONT_PX;
+}
 const IMPORT_RE = /(?:^|[\s;])(?:import|export)\s+(?:[^'"]*?\s+from\s+)?['"]([^'"]+)['"]/g;
 const CSS_URL_RE = /\burl\(\s*(["']?)(.*?)\1\s*\)/gi;
 
@@ -119,6 +128,9 @@ for (const file of files) {
       for (const [pattern, message] of STYLE_BANNED) {
         if (pattern.test(text)) report(rel(file), i + 1, message);
       }
+      for (const match of text.matchAll(/font-size\s*:\s*([^;}]*)/gi)) {
+        if (fontSizeBelowMinimum(match[1])) report(rel(file), i + 1, `font-size ${match[1].trim()} is below the ${MIN_FONT_PX}px minimum`);
+      }
       for (const match of text.matchAll(CSS_URL_RE)) {
         const address = match[2];
         if (address === '' || address.startsWith('#') || /^data:/i.test(address)) continue;
@@ -138,6 +150,9 @@ for (const file of files) {
   codeBytes += size;
   const lines = stripComments(readFileSync(file, 'utf8')).split('\n');
   lines.forEach((text, i) => {
+    for (const match of text.matchAll(/fontSize\s*:\s*['\"]?([0-9]*\.?[0-9]+(?:px|rem|em|pt)?)/gi)) {
+      if (fontSizeBelowMinimum(match[1])) report(rel(file), i + 1, `fontSize ${match[1]} is below the ${MIN_FONT_PX}px minimum`);
+    }
     for (const [pattern, message] of BANNED) {
       if (pattern.test(text)) report(rel(file), i + 1, message);
     }

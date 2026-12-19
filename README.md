@@ -1,12 +1,34 @@
 # HDFS Reliability Lab
 
-An interactive Stanford Probability for AI final project about estimating whether an observed HDFS block trace matches the dataset's anomaly label.
+**Live site:** https://hdfs-reliability-lab.vercel.app/
 
-- **Research code, model and experiments:** [System Reliability and Failure Prediction](https://github.com/gagankishoreint-glitch/System-Reliability-and-Failure-Detection)
-- **Website repository:** [HDFS Reliability Lab](https://github.com/gagankishoreint-glitch/HDFS-Reliability-Lab)
+An interactive research microsite for a Stanford Probability for AI final project. It examines whether an observed HDFS block trace matches the dataset's anomaly label using a locally executed logistic-regression model.
 
-The website uses the exported logistic-regression model locally. It classifies observed traces; it does not predict future failures.
+The project focuses on probabilistic classification of observed traces. It does **not** forecast future failures or establish that an anomaly label corresponds to a physical system failure. Reported evaluation results describe the documented held-out dataset and should be read alongside the methodology and limitations on the site.
 
-Run locally with `npm install` and `npm run dev`. Check the Stanford rules with `node tools/check.mjs`.
+## Project links
 
-Thumbnail: `thumbnail/thumbnail.png`. The website files to submit are inside `app/`.
+- **Live research site:** https://hdfs-reliability-lab.vercel.app/
+- **Research code, model and experiments:** https://github.com/gagankishoreint-glitch/System-Reliability-and-Failure-Detection
+- **Website source:** https://github.com/gagankishoreint-glitch/HDFS-Reliability-Lab
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Checks
+
+```bash
+node tools/check.mjs
+node tools/test-model.mjs
+npm run build
+```
+
+The interactive model runs in the browser using the checked-in `app/model.json` artifact. No runtime API or external inference service is required.
+
+## Topics
+
+`hdfs` `reliability` `anomaly-detection` `log-analysis` `machine-learning` `logistic-regression` `probability` `react` `vite` `research`
